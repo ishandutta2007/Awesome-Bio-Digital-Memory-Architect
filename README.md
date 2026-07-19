@@ -1,4 +1,8 @@
-# Bio-Digital Memory Architect — Interview Questions
+<p align="center">
+  <img src="assets/banner.svg" alt="Bio-Digital Memory Architect Banner" width="100%">
+</p>
+
+# 🧬 Bio-Digital Memory Architect — Interview Questions 🧠
 
 A curated collection of interview questions (with answers) for **"Bio-Digital Memory Architect"** — a speculative, forward-looking role imagining an engineer who designs systems at the intersection of **biological memory (neuroscience), synthetic/molecular data storage (e.g., DNA data storage), and bio-integrated digital systems** that read, write, or preserve memory-like information across biological and digital substrates.
 
@@ -10,10 +14,10 @@ A curated collection of interview questions (with answers) for **"Bio-Digital Me
 
 ## 🧬 What this speculative role would draw from
 
-- **Molecular & synthetic data storage** — DNA data storage, other molecular storage media, encoding/decoding schemes, error correction for chemical substrates
-- **Memory neuroscience** — how biological memory is encoded, consolidated, retrieved, and can (in principle) be read or written to
-- **Bio-integration engineering** — interfacing digital systems with living tissue, biocompatibility, long-term implantable or wearable memory-adjacent devices
-- **Ethics & philosophy of augmented memory** — identity, authenticity, consent, and the societal implications of externalized or edited memory
+- 🧠 **Memory neuroscience** — how biological memory is encoded, consolidated, retrieved, and can (in principle) be read or written to
+- 🧬 **Molecular & synthetic data storage** — DNA data storage, other molecular storage media, encoding/decoding schemes, error correction for chemical substrates
+- 🔌 **Bio-integration engineering** — interfacing digital systems with living tissue, biocompatibility, long-term implantable or wearable memory-adjacent devices
+- ⚖️ **Ethics & philosophy of augmented memory** — identity, authenticity, consent, and the societal implications of externalized or edited memory
 
 ---
 
@@ -21,17 +25,17 @@ A curated collection of interview questions (with answers) for **"Bio-Digital Me
 
 | # | Category | File | Questions |
 |---|----------|------|-----------|
-| 1 | Memory Neuroscience Fundamentals | [`questions/01-memory-neuroscience-fundamentals.md`](questions/01-memory-neuroscience-fundamentals.md) | 20 |
-| 2 | Molecular & DNA Data Storage | [`questions/02-molecular-dna-data-storage.md`](questions/02-molecular-dna-data-storage.md) | 20 |
-| 3 | Bio-Digital Interface & Encoding Design | [`questions/03-bio-digital-interface-encoding.md`](questions/03-bio-digital-interface-encoding.md) | 20 |
-| 4 | Bio-Integration Engineering & Materials | [`questions/04-bio-integration-engineering-materials.md`](questions/04-bio-integration-engineering-materials.md) | 18 |
-| 5 | Data Integrity, Error Correction & Longevity | [`questions/05-data-integrity-error-correction-longevity.md`](questions/05-data-integrity-error-correction-longevity.md) | 16 |
-| 6 | Systems, Retrieval & Read/Write Architecture | [`questions/06-systems-retrieval-readwrite-architecture.md`](questions/06-systems-retrieval-readwrite-architecture.md) | 16 |
-| 7 | Safety, Risk & Failure Analysis | [`questions/07-safety-risk-failure-analysis.md`](questions/07-safety-risk-failure-analysis.md) | 15 |
-| 8 | Regulatory & Biosecurity Considerations | [`questions/08-regulatory-biosecurity.md`](questions/08-regulatory-biosecurity.md) | 10 |
-| 9 | Ethics, Identity & Philosophy of Memory | [`questions/09-ethics-identity-philosophy.md`](questions/09-ethics-identity-philosophy.md) | 12 |
-| 10 | System Design / Speculative Case Studies | [`questions/10-system-design-case-studies.md`](questions/10-system-design-case-studies.md) | 6 |
-| 11 | Behavioral & Cross-Functional | [`questions/11-behavioral-cross-functional.md`](questions/11-behavioral-cross-functional.md) | 11 |
+| 1 | 🧠 Memory Neuroscience Fundamentals | [`questions/01-memory-neuroscience-fundamentals.md`](questions/01-memory-neuroscience-fundamentals.md) | 20 |
+| 2 | 🧬 Molecular & DNA Data Storage | [`questions/02-molecular-dna-data-storage.md`](questions/02-molecular-dna-data-storage.md) | 20 |
+| 3 | 🔌 Bio-Digital Interface & Encoding Design | [`questions/03-bio-digital-interface-encoding.md`](questions/03-bio-digital-interface-encoding.md) | 20 |
+| 4 | 🧫 Bio-Integration Engineering & Materials | [`questions/04-bio-integration-engineering-materials.md`](questions/04-bio-integration-engineering-materials.md) | 18 |
+| 5 | 🛡️ Data Integrity, Error Correction & Longevity | [`questions/05-data-integrity-error-correction-longevity.md`](questions/05-data-integrity-error-correction-longevity.md) | 16 |
+| 6 | 💾 Systems, Retrieval & Read/Write Architecture | [`questions/06-systems-retrieval-readwrite-architecture.md`](questions/06-systems-retrieval-readwrite-architecture.md) | 16 |
+| 7 | ⚠️ Safety, Risk & Failure Analysis | [`questions/07-safety-risk-failure-analysis.md`](questions/07-safety-risk-failure-analysis.md) | 15 |
+| 8 | ⚖️ Regulatory & Biosecurity Considerations | [`questions/08-regulatory-biosecurity.md`](questions/08-regulatory-biosecurity.md) | 10 |
+| 9 | 🔮 Ethics, Identity & Philosophy of Memory | [`questions/09-ethics-identity-philosophy.md`](questions/09-ethics-identity-philosophy.md) | 12 |
+| 10 | 🏗️ System Design / Speculative Case Studies | [`questions/10-system-design-case-studies.md`](questions/10-system-design-case-studies.md) | 6 |
+| 11 | 👥 Behavioral & Cross-Functional | [`questions/11-behavioral-cross-functional.md`](questions/11-behavioral-cross-functional.md) | 11 |
 
 **Total: 164 questions with answers.**
 
