@@ -2,7 +2,15 @@
   <img src="assets/banner.svg" alt="Bio-Digital Memory Architect Banner" width="100%">
 </p>
 
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a> <a href="LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Bio-Digital-Memory-Architect" alt="License"/></a> <a href="https://github.com/ishandutta2007/Awesome-Bio-Digital-Memory-Architect/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Bio-Digital-Memory-Architect" alt="GitHub stars"/></a> <a href="https://github.com/ishandutta2007/Awesome-Bio-Digital-Memory-Architect/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Bio-Digital-Memory-Architect" alt="GitHub forks"/></a>
+</p>
+
 # 🧬 Bio-Digital Memory Architect — Interview Questions 🧠
+
+<!-- SEO Optimization Tags -->
+<meta name="description" content="A comprehensive curated list of interview questions and answers for the speculative role of Bio-Digital Memory Architect. Explore memory neuroscience, molecular/DNA data storage, bio-digital interface design, and neural engineering." />
+<meta name="keywords" content="bio-digital memory, DNA data storage, neuroscience, synthetic biology, neural interface, bio-integration engineering, computational neuroscience, BCI, brain computer interface, speculative design, interview preparation" />
 
 A curated collection of interview questions (with answers) for **"Bio-Digital Memory Architect"** — a speculative, forward-looking role imagining an engineer who designs systems at the intersection of **biological memory (neuroscience), synthetic/molecular data storage (e.g., DNA data storage), and bio-integrated digital systems** that read, write, or preserve memory-like information across biological and digital substrates.
 
